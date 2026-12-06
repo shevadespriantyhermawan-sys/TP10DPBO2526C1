@@ -2,15 +2,7 @@
 
 Tugas Praktikum 10 – **Desain dan Pemrograman Berbasis Objek (DPBO)**, Modul 11: *Model-View-ViewModel (MVVM)*.
 
-> **Janji/Pernyataan:** Saya mengerjakan Tugas Praktikum 10 dalam mata kuliah DPBO untuk keberkahanNya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin.
->
-> *(Silakan sesuaikan nama, NIM, dan kelas di bawah ini sebelum di-upload.)*
->
-> - Nama : `<isi nama>`
-> - NIM  : `<isi NIM>`
-> - Kelas: `<isi kelas>`
-
----
+Saya Sheva Desprianty Hermawan dengan NIM [2511645] mengerjakan Tugas Praktikum 10 pada Mata Kuliah Desain dan Pemrograman Berorientasi Objek (DPBO) untuk keberkahan-Nya maka saya tidak melakukan kecurangan seperti yang telah dispesifikasikan. Aamiin
 
 ## 1. Deskripsi Singkat
 
