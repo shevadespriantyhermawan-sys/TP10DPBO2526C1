@@ -1,0 +1,26 @@
+<section class="page-head">
+    <div><h1>Pemilik Hewan</h1><p>{{total}} pemilik terdaftar</p></div>
+    <a class="btn btn-primary" href="index.php?entity=pemilik&amp;action=create">+ Tambah Pemilik</a>
+</section>
+<div class="card table-wrap">
+    <table>
+        <thead><tr><th>#</th><th>Nama</th><th>Telepon</th><th>Alamat</th><th>Hewan</th><th class="actions">Aksi</th></tr></thead>
+        <tbody>
+<!--ROW_START-->
+            <tr>
+                <td>{{id}}</td>
+                <td><strong>{{nama_pemilik}}</strong></td>
+                <td>{{telepon}}</td>
+                <td>{{alamat}}</td>
+                <td><span class="badge">{{jumlah_hewan}} ekor</span></td>
+                <td class="actions">
+                    <a class="btn btn-sm btn-ghost" href="index.php?entity=pemilik&amp;action=edit&amp;id={{id}}">Edit</a>
+                    <form method="post" action="index.php?entity=pemilik&amp;action=delete&amp;id={{id}}" onsubmit="return confirm('Hapus pemilik ini?');">
+                        <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+                    </form>
+                </td>
+            </tr>
+<!--ROW_END-->
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,17 @@
+<section class="page-head"><div><h1>{{heading}}</h1><p>Lengkapi data pemilik hewan.</p></div></section>
+{{error}}
+<form class="card form" method="post" action="{{action}}">
+    <label>Nama Pemilik
+        <input type="text" name="nama_pemilik" value="{{nama_pemilik}}" maxlength="100" required>
+    </label>
+    <label>Telepon
+        <input type="text" name="telepon" value="{{telepon}}" maxlength="20" required>
+    </label>
+    <label>Alamat
+        <textarea name="alamat" rows="3" maxlength="255" required>{{alamat}}</textarea>
+    </label>
+    <div class="form-actions">
+        <a class="btn btn-ghost" href="index.php?entity=pemilik">Batal</a>
+        <button class="btn btn-primary" type="submit">Simpan</button>
+    </div>
+</form>

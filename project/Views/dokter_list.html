@@ -1,0 +1,26 @@
+<section class="page-head">
+    <div><h1>Dokter Hewan</h1><p>{{total}} dokter bertugas</p></div>
+    <a class="btn btn-primary" href="index.php?entity=dokter&amp;action=create">+ Tambah Dokter</a>
+</section>
+<div class="card table-wrap">
+    <table>
+        <thead><tr><th>#</th><th>Nama</th><th>Spesialisasi</th><th>Telepon</th><th>Kunjungan</th><th class="actions">Aksi</th></tr></thead>
+        <tbody>
+<!--ROW_START-->
+            <tr>
+                <td>{{id}}</td>
+                <td><strong>{{nama_dokter}}</strong></td>
+                <td>{{spesialisasi}}</td>
+                <td>{{telepon}}</td>
+                <td><span class="badge">{{jumlah_kunjungan}} kali</span></td>
+                <td class="actions">
+                    <a class="btn btn-sm btn-ghost" href="index.php?entity=dokter&amp;action=edit&amp;id={{id}}">Edit</a>
+                    <form method="post" action="index.php?entity=dokter&amp;action=delete&amp;id={{id}}" onsubmit="return confirm('Hapus dokter ini?');">
+                        <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+                    </form>
+                </td>
+            </tr>
+<!--ROW_END-->
+        </tbody>
+    </table>
+</div>

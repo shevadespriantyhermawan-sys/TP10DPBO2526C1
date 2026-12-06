@@ -1,0 +1,17 @@
+<section class="page-head"><div><h1>{{heading}}</h1><p>Lengkapi data dokter hewan.</p></div></section>
+{{error}}
+<form class="card form" method="post" action="{{action}}">
+    <label>Nama Dokter
+        <input type="text" name="nama_dokter" value="{{nama_dokter}}" maxlength="100" required>
+    </label>
+    <label>Spesialisasi
+        <input type="text" name="spesialisasi" value="{{spesialisasi}}" maxlength="100" required>
+    </label>
+    <label>Telepon
+        <input type="text" name="telepon" value="{{telepon}}" maxlength="20" required>
+    </label>
+    <div class="form-actions">
+        <a class="btn btn-ghost" href="index.php?entity=dokter">Batal</a>
+        <button class="btn btn-primary" type="submit">Simpan</button>
+    </div>
+</form>

@@ -1,0 +1,30 @@
+<section class="page-head"><div><h1>{{heading}}</h1><p>Catat pemeriksaan hewan di klinik.</p></div></section>
+{{error}}
+<form class="card form" method="post" action="{{action}}">
+    <div class="grid-2">
+        <label>Hewan
+            <select name="id_hewan" required>{{options_hewan}}</select>
+        </label>
+        <label>Dokter
+            <select name="id_dokter" required>{{options_dokter}}</select>
+        </label>
+    </div>
+    <div class="grid-2">
+        <label>Tanggal
+            <input type="date" name="tanggal" value="{{tanggal}}" required>
+        </label>
+        <label>Biaya (Rp)
+            <input type="number" name="biaya" min="0" step="1" value="{{biaya}}" required>
+        </label>
+    </div>
+    <label>Keluhan
+        <input type="text" name="keluhan" value="{{keluhan}}" maxlength="255" required>
+    </label>
+    <label>Diagnosa <small class="muted">(opsional)</small>
+        <input type="text" name="diagnosa" value="{{diagnosa}}" maxlength="255">
+    </label>
+    <div class="form-actions">
+        <a class="btn btn-ghost" href="index.php?entity=kunjungan">Batal</a>
+        <button class="btn btn-primary" type="submit">Simpan</button>
+    </div>
+</form>

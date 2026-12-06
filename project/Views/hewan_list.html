@@ -1,0 +1,26 @@
+<section class="page-head">
+    <div><h1>Hewan Peliharaan</h1><p>{{total}} hewan terdaftar</p></div>
+    <a class="btn btn-primary" href="index.php?entity=hewan&amp;action=create">+ Tambah Hewan</a>
+</section>
+<div class="card table-wrap">
+    <table>
+        <thead><tr><th>#</th><th>Nama</th><th>Jenis</th><th>Umur</th><th>Pemilik</th><th class="actions">Aksi</th></tr></thead>
+        <tbody>
+<!--ROW_START-->
+            <tr>
+                <td>{{id}}</td>
+                <td><span class="pet-icon">{{icon}}</span> <strong>{{nama_hewan}}</strong></td>
+                <td>{{jenis}}</td>
+                <td>{{umur}} tahun</td>
+                <td>{{nama_pemilik}}</td>
+                <td class="actions">
+                    <a class="btn btn-sm btn-ghost" href="index.php?entity=hewan&amp;action=edit&amp;id={{id}}">Edit</a>
+                    <form method="post" action="index.php?entity=hewan&amp;action=delete&amp;id={{id}}" onsubmit="return confirm('Hapus hewan ini?');">
+                        <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+                    </form>
+                </td>
+            </tr>
+<!--ROW_END-->
+        </tbody>
+    </table>
+</div>

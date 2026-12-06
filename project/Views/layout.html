@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{title}} · PawCare Klinik Hewan</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="brand">
+            <span class="logo">🐾</span>
+            <div><strong>PawCare</strong><small>Klinik Hewan</small></div>
+        </div>
+        <nav>
+            <a class="{{active_kunjungan}}" href="index.php?entity=kunjungan">🩺 Kunjungan</a>
+            <a class="{{active_hewan}}" href="index.php?entity=hewan">🐕 Hewan</a>
+            <a class="{{active_pemilik}}" href="index.php?entity=pemilik">👤 Pemilik</a>
+            <a class="{{active_dokter}}" href="index.php?entity=dokter">🧑‍⚕️ Dokter</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        {{flash}}
+        {{content}}
+    </main>
+
+    <footer>TP10 DPBO · MVVM PHP Native · Views berupa HTML murni dengan data binding</footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<section class="page-head">
+    <div><h1>Kunjungan Klinik</h1><p>{{total}} catatan pemeriksaan</p></div>
+    <a class="btn btn-primary" href="index.php?entity=kunjungan&amp;action=create">+ Tambah Kunjungan</a>
+</section>
+<div class="card table-wrap">
+    <table>
+        <thead><tr><th>#</th><th>Tanggal</th><th>Hewan</th><th>Dokter</th><th>Keluhan</th><th>Diagnosa</th><th>Biaya</th><th class="actions">Aksi</th></tr></thead>
+        <tbody>
+<!--ROW_START-->
+            <tr>
+                <td>{{id}}</td>
+                <td>{{tanggal}}</td>
+                <td><strong>{{nama_hewan}}</strong> <small class="muted">({{jenis}})</small><br><small class="muted">milik {{nama_pemilik}}</small></td>
+                <td>{{nama_dokter}}</td>
+                <td>{{keluhan}}</td>
+                <td>{{diagnosa}}</td>
+                <td class="money">{{biaya}}</td>
+                <td class="actions">
+                    <a class="btn btn-sm btn-ghost" href="index.php?entity=kunjungan&amp;action=edit&amp;id={{id}}">Edit</a>
+                    <form method="post" action="index.php?entity=kunjungan&amp;action=delete&amp;id={{id}}" onsubmit="return confirm('Hapus catatan kunjungan ini?');">
+                        <button class="btn btn-sm btn-danger" type="submit">Hapus</button>
+                    </form>
+                </td>
+            </tr>
+<!--ROW_END-->
+        </tbody>
+    </table>
+</div>
